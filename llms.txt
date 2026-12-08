@@ -1,0 +1,48 @@
+# 9xenai
+> AI consulting, automation and software company based in Dhaka, Bangladesh. Chatbots, voice agents, workflow automation and enterprise AI for businesses in the Middle East, Europe, Asia-Pacific, North America and Africa. Fixed-scope pilots, prices in USD.
+
+## Key pages
+- [Home](https://9xenai.online/)
+- [about](https://9xenai.online/about/)
+- [ae](https://9xenai.online/ae/)
+- [ai-use](https://9xenai.online/ai-use/)
+- [approach](https://9xenai.online/approach/)
+- [au](https://9xenai.online/au/)
+- [ca](https://9xenai.online/ca/)
+- [cases](https://9xenai.online/cases/)
+- [contact](https://9xenai.online/contact/)
+- [cookies](https://9xenai.online/cookies/)
+- [de](https://9xenai.online/de/)
+- [dpa](https://9xenai.online/dpa/)
+- [enterprise](https://9xenai.online/enterprise/)
+- [eu](https://9xenai.online/eu/)
+- [fr](https://9xenai.online/fr/)
+- [global](https://9xenai.online/global/)
+- [how-we-work](https://9xenai.online/how-we-work/)
+- [industries](https://9xenai.online/industries/)
+- [insights](https://9xenai.online/insights/)
+- [it](https://9xenai.online/it/)
+- [nda](https://9xenai.online/nda/)
+- [pricing](https://9xenai.online/pricing/)
+- [privacy](https://9xenai.online/privacy/)
+- [procurement](https://9xenai.online/procurement/)
+- [products](https://9xenai.online/products/)
+- [qa](https://9xenai.online/qa/)
+- [sa](https://9xenai.online/sa/)
+- [security](https://9xenai.online/security/)
+- [services](https://9xenai.online/services/)
+- [services/agents](https://9xenai.online/services/agents/)
+- [services/aisec](https://9xenai.online/services/aisec/)
+- [services/automation](https://9xenai.online/services/automation/)
+- [services/chatbots](https://9xenai.online/services/chatbots/)
+- [services/content](https://9xenai.online/services/content/)
+- [services/custom](https://9xenai.online/services/custom/)
+- [services/data](https://9xenai.online/services/data/)
+- [services/dataeng](https://9xenai.online/services/dataeng/)
+- [services/experience](https://9xenai.online/services/experience/)
+- [services/finance](https://9xenai.online/services/finance/)
+- [services/fullscale](https://9xenai.online/services/fullscale/)
+
+## Contact
+- Email: 9xenaiii@protonmail.com
+- Address: House-234, Road No-21, Block F, Bashundhara R/A, Dhaka-1229, Bangladesh
